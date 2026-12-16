@@ -60,8 +60,9 @@ async function playEpisode(index) {
   if (currentEpisode !== index) {
     currentEpisode = index;
     audio.pause();
-    audio.src = episode.file;
-    audio.load();
+audio.src = episode.file;
+console.log("Audio URL:", audio.src);
+audio.load();
 
     playerTitle.textContent = episode.title;
     playerSubtitle.textContent = `Academese · ${episode.level}`;

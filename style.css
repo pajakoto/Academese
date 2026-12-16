@@ -365,6 +365,22 @@ h1 {
   accent-color: var(--purple);
   cursor: pointer;
 }
+/* Volume control */
+#volume {
+  width: 85px;
+  accent-color: var(--purple);
+  cursor: pointer;
+}
+
+#volume:hover,
+#progress:hover {
+  accent-color: var(--light-purple);
+}
+
+.volume-icon {
+  font-size: 16px !important;
+  cursor: default;
+}
 
 .about {
   display: grid;

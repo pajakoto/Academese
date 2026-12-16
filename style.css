@@ -484,6 +484,9 @@ footer > a:last-child {
 
   .player-controls { justify-content: center; }
   #progress { flex: 1; }
+  #volume {
+  width: 85px;
+  flex-shrink: 0;
   footer { flex-wrap: wrap; }
 }
 

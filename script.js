@@ -15,8 +15,13 @@ const grid = document.getElementById("episodeGrid");
 const audio = document.getElementById("audioPlayer");
 const playButton = document.getElementById("playButton");
 const progress = document.getElementById("progress");
+const volume = document.getElementById("volume");
 
 let currentEpisode = -1;
+
+volume.addEventListener("input", () => {
+  audio.volume = volume.value;
+});
 
 function renderEpisodes() {
   grid.innerHTML = episodes.map((ep, index) => `

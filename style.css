@@ -537,6 +537,15 @@ footer > a:last-child {
   footer { flex-wrap: wrap; }
 }
 
+.episode-card.is-active {
+  border-color: var(--purple);
+  box-shadow: 0 0 0 1px #9464ed66, 0 12px 30px #00000055;
+}
+
+.episode-card.is-active button {
+  background: var(--purple);
+}
+
 @media (max-width: 560px) {
   nav { font-size: 11px; gap: 10px; }
   .logo { font-size: 22px; }
